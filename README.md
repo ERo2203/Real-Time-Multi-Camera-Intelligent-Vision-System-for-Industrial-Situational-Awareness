@@ -1,0 +1,1 @@
+An Ai generated code based on architecture. This can run with a 4 camera setup and follows the metadata over pixels method of Tawny. It has set constraints and all the basic requirements to operate. Set a low learning rate for industrial focused setup.
